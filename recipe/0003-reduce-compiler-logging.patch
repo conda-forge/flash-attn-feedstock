@@ -1,8 +1,8 @@
 diff --git a/hopper/setup.py b/hopper/setup.py
-index 39e2e06..725fbea 100755
+index 83e0e05..0ca318f 100755
 --- a/hopper/setup.py
 +++ b/hopper/setup.py
-@@ -667,7 +667,6 @@ if not SKIP_CUDA_BUILD:
+@@ -673,7 +673,6 @@ if not SKIP_CUDA_BUILD:
          "--use_fast_math",
          # "--keep",
          # "--ptxas-options=--verbose,--register-usage-level=5,--warn-on-local-memory-usage",  # printing out number of registers
@@ -10,4 +10,3 @@ index 39e2e06..725fbea 100755
          # f"--split-compile={os.getenv('NVCC_THREADS', '4')}",  # split-compile is faster
          "-lineinfo",  # TODO: disable this for release to reduce binary size
          "-DCUTE_SM90_EXTENDED_MMA_SHAPES_ENABLED",  # Necessary for the WGMMA shapes that we use
-         "-DCUTLASS_ENABLE_GDC_FOR_SM90",  # For PDL
