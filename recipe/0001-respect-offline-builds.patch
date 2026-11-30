@@ -1,8 +1,9 @@
 diff --git a/hopper/setup.py b/hopper/setup.py
-index e3926ae..2821704 100755
+index 67fa677..c7c3533 100755
 --- a/hopper/setup.py
 +++ b/hopper/setup.py
-@@ -494,6 +494,6 @@ ext_modules = []
+@@ -494,7 +494,7 @@ cmdclass = {}
+ ext_modules = []
  # We want this even if SKIP_CUDA_BUILD because when we run python setup.py sdist we want the .hpp
  # files included in the source distribution, in case the user compiles from source.
 -if not USE_TRITON_ROCM:

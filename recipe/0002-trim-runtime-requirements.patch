@@ -1,8 +1,9 @@
 diff --git a/hopper/setup.py b/hopper/setup.py
-index 2821704..39e2e06 100755
+index c7c3533..83e0e05 100755
 --- a/hopper/setup.py
 +++ b/hopper/setup.py
-@@ -791,20 +791,8 @@ class CachedWheelsCommand(_bdist_wheel):
+@@ -796,21 +796,9 @@ class CachedWheelsCommand(_bdist_wheel):
+             # If the wheel could not be downloaded, build from source
              super().run()
  
 -# Build install_requires based on platform
