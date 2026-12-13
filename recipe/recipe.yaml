@@ -51,9 +51,15 @@ outputs:
         - libcusparse-dev
         - pip
         - python
+        # setup.py links libpython for -Wl,--no-undefined, and python 3.15 no longer
+        # pulls it in; build.sh drops the NEEDED entry again, hence the ignore below
+        - libpython
         - pytorch
         - pytorch * cuda*
         - setuptools
+      ignore_run_exports:
+        by_name:
+          - libpython
     build:
       script:
         env:
